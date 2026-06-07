@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=320" />
+  <title>WordStats</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <h1>WordStats</h1>
+    <textarea id="textInput" placeholder="在此输入或粘贴文字..." spellcheck="false"></textarea>
+    <div class="toolbar">
+      <button id="clearBtn">清空</button>
+    </div>
+    <div id="stats">
+      <div class="stat-item">
+        <span class="stat-label">总字符数（含空格）</span>
+        <span class="stat-value" id="totalChars">0</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">字符数（不含空格）</span>
+        <span class="stat-value" id="charsNoSpace">0</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">字数（中+英）</span>
+        <span class="stat-value" id="wordCount">0</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">汉字数</span>
+        <span class="stat-value" id="chineseCharCount">0</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">字母数</span>
+        <span class="stat-value" id="letterCount">0</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">数字数</span>
+        <span class="stat-value" id="digitCount">0</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">标点符号数</span>
+        <span class="stat-value" id="punctuationCount">0</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">空格数</span>
+        <span class="stat-value" id="spaceCount">0</span>
+      </div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

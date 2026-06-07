@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "WordStats",
+  "version": "1.0",
+  "description": "文字统计工具 - 统计字数、字符数、标点符号等",
+  "permissions": [],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "WordStats",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
